@@ -1,0 +1,7 @@
+{
+  "npmName": "@rivergate-dev/sdk",
+  "npmVersion": "0.1.0",
+  "supportsES6": true,
+  "useSingleRequestParameter": true,
+  "dateLibrary": "string"
+}

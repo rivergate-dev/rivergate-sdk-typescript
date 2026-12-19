@@ -1,0 +1,25 @@
+{
+  "name": "@rivergate-dev/sdk",
+  "version": "0.1.0",
+  "description": "Typed TypeScript SDK for Rivergate ANUBIS, HORUS, and OSIRIS APIs",
+  "author": "Rivergate SDK Maintainers",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rivergate-dev/rivergate-sdk-typescript.git"
+  },
+  "bugs": {
+    "url": "https://github.com/rivergate-dev/rivergate-sdk-typescript/issues"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "module": "./dist/esm/index.js",
+  "sideEffects": false,
+  "scripts": {
+    "build": "tsc && tsc -p tsconfig.esm.json",
+    "prepare": "npm run build"
+  },
+  "devDependencies": {
+    "typescript": "^4.0 || ^5.0"
+  }
+}
